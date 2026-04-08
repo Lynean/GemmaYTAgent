@@ -1,0 +1,66 @@
+{
+  "content_type": [
+    "Original studio track",
+    "Music video",
+    "Live performance",
+    "Cover version",
+    "Remix",
+    "Acoustic version",
+    "Instrumental",
+    "Playlist mix",
+    "Lyric video"
+  ],
+  "genre": [
+    "Pop",
+    "Rock",
+    "Hip-hop",
+    "R&B Soul",
+    "Electronic EDM",
+    "Jazz",
+    "Classical",
+    "Country",
+    "Folk Indie",
+    "Metal",
+    "K-pop",
+    "Lo-fi",
+    "Reggae",
+    "Latin",
+    "Anime J-pop",
+    "Vietnamese pop",
+    "Alternative"
+  ],
+  "mood": [
+    "Energetic",
+    "Chill",
+    "Happy upbeat",
+    "Melancholic sad",
+    "Romantic",
+    "Dark intense",
+    "Peaceful calm",
+    "Nostalgic",
+    "Motivating",
+    "Dreamy",
+    "Aggressive"
+  ],
+  "use_case": [
+    "Party dancing",
+    "Study focus",
+    "Workout gym",
+    "Sleep relax",
+    "Driving",
+    "Meditation",
+    "Background ambient",
+    "Morning boost",
+    "Heartbreak"
+  ],
+  "language": [
+    "Vietnamese",
+    "English",
+    "Japanese",
+    "Korean",
+    "Spanish",
+    "Chinese",
+    "French",
+    "Portuguese"
+  ]
+}

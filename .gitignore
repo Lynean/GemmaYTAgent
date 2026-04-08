@@ -1,0 +1,24 @@
+# Virtual environment
+.venv/
+
+# Claude Code
+.claude/
+CLAUDE.md
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Secrets and credentials
+GemmaToken.txt
+client_secrets.json
+token.json
+LastFM.txt
+
+# Local data (generated at runtime)
+data/
+
+# Model cache
+*.bin
+*.safetensors
